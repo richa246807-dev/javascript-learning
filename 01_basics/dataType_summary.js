@@ -23,12 +23,17 @@ const bigNumber = 23467221677n
 
 // Array , Objects , Functions
 
-const heros = [ "shaktiman" , "doga"]
+// const heros = [ "shaktiman" , "doga"]
 
-let myObj = {
-    name : "richa",
-    age: 20
-}
-const myFunction = function(){
-    console.log("hello World")
-}
+// let myObj = {
+//     name : "richa",
+//     age: 20
+// }
+// const myFunction = function(){
+//     console.log("hello World")
+// }
+
+//*************Memory Space********** */
+
+// Stack(Primitive datatype) is uses copy of data
+//Heap(Non-primitive) is uses original data 
